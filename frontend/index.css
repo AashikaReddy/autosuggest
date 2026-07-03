@@ -1,6 +1,13 @@
 h1{
-    background-color: brown;
+    color:crimson;
 }
-body{
-    background-color: blue;
+#home-intro{
+    text-align: center;
+    border: 3px solid black;
+}
+#home-intro:hover{
+    background-color:darkgray;
+}
+#p2{
+    color:blue;
 }
