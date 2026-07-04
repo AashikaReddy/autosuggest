@@ -1,26 +1,66 @@
-h1{
-    color:crimson;
+h1 {
+  color: red;
 }
-#home-intro{
-    text-align: center;
-    border: 3px solid black;
-}
-#home-intro:hover{
-    background-color:darkgray;
-}
-#p2{
-    color:blue;
-}
-#nav{
-    text-align:center;
-    background-color:brown;
-    height:25px;
-    padding-top:5px;
-    margin-bottom:5px
-}
-#nav a{
-    margin:0px 9px;
-    text-decoration:none;
-    color:azure;
 
+/* property : value */
+
+
+#home-intro{
+  text-align: center;
+  border: 3px solid blue;
+
+}
+
+#home-intro:hover{
+  background-color: rgb(118, 115, 115);
+}
+
+#p2{
+  color: blue;
+}
+
+#navbar{
+  text-align: center;
+  background-color: brown;
+  height: 25px;
+  padding-top: 5px;
+  margin-bottom: 5px;
+}
+
+#navbar a{
+  margin: 0px 5px;
+  text-decoration: none;
+  color: white;
+}
+
+#card{
+  align-items: center;
+  margin-top: 5px;
+  height: 580px;
+  width: 300px;
+  border: 3px solid black;
+  margin: 3px auto;
+  border-radius: 5px;
+
+}
+
+#card-img{
+  width: 300px;
+  height: 300px;
+  align-items: center;
+  margin: 0px auto;
+}
+
+img{
+  width: 300px;
+  height: 300px;
+  border-radius: 5px;
+}
+
+#action{
+  text-align: center;
+}
+
+button{
+    width : 100%;
 }
